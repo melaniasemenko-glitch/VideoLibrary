@@ -1,0 +1,112 @@
+﻿<Window x:Class="VideoLibrary.Views.AddMovieWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Додати фільм"
+        Height="700"
+        Width="500"
+        WindowStartupLocation="CenterOwner"
+        Background="#171B24"
+        ResizeMode="NoResize">
+
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        
+        <StackPanel Grid.Row="0" Margin="0,0,0,20">
+            <TextBlock Text="НОВИЙ ФІЛЬМ"
+                       FontSize="25"
+                       FontWeight="Bold"
+                       Foreground="#E8B86D"/>
+
+            <TextBlock Text="Заповніть інформацію про фільм"
+                       Foreground="#AAB2C0"
+                       Margin="0,5,0,0"/>
+        </StackPanel>
+
+       
+        <ScrollViewer Grid.Row="1"
+                      VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+
+                <TextBlock Text="Назва фільму"
+                           Foreground="White"/>
+                <TextBox x:Name="txtTitle"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Режисер"
+                           Foreground="White"/>
+                <TextBox x:Name="txtDirector"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Жанр"
+                           Foreground="White"/>
+                <TextBox x:Name="txtGenre"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Рік випуску"
+                           Foreground="White"/>
+                <TextBox x:Name="txtYear"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Країна"
+                           Foreground="White"/>
+                <TextBox x:Name="txtCountry"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Тривалість (хвилини)"
+                           Foreground="White"/>
+                <TextBox x:Name="txtDuration"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Рейтинг"
+                           Foreground="White"/>
+                <TextBox x:Name="txtRating"
+                         Margin="0,5,0,15"
+                         Height="35"/>
+
+                <TextBlock Text="Опис"
+                           Foreground="White"/>
+                <TextBox x:Name="txtDescription"
+                         Margin="0,5,0,15"
+                         Height="90"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"
+                         VerticalScrollBarVisibility="Auto"/>
+
+            </StackPanel>
+        </ScrollViewer>
+
+        
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,15,0,0">
+
+            <Button Content="Скасувати"
+              Width="110"
+              Height="38"
+              Margin="0,0,10,0"
+              IsCancel="True"/>
+
+            <Button Content="Додати"
+                    Width="110"
+                    Height="38"
+                    Background="#E8B86D"
+                    Foreground="#171B24"
+                    FontWeight="Bold"
+                    BorderThickness="0"
+                    Click="AddButton_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
